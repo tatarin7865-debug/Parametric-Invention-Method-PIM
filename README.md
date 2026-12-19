@@ -46,4 +46,4 @@ This methodology and its AI prompt architecture are created strictly for **peace
 ## Book & Contact
 
 * **Read the Full Book Online (Free PDF):** *"A New Method for the Aspiring Inventor"* — available on the [Official PIM Homepage](https://google.com).
-* **Author Contact:** `SalavatL@List.ru`
+* **Author Contact:** tatarin7865@gmail.com``
