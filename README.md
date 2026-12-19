@@ -1,8 +1,8 @@
 # Parametric Invention Method (PIM) — AI Engineering Framework
 
-**Official Website & Full Book (Free PDF):** [New Method of Invention](https://google.com)  
-**Solved Classic Problems:** [Step-by-Step Walkthroughs](https://google.com)  
-**Patents & Case Studies:** [Real-World Engineering Applications](https://google.com)  
+**Official Website & Full Book (Free PDF):** (https://sites.google.com/view/new-method-of-invention/home)  
+**Solved Classic Problems:** (https://sites.google.com/view/new-method-of-invention/solving-classic-problems) 
+**Patents & Case Studies:** (https://sites.google.com/view/new-method-of-invention/patents-case-studies)  
 
 ---
 
@@ -44,5 +44,5 @@ This methodology and its AI prompt architecture are created strictly for **peace
 
 ## Book & Contact
 
-* **Read the Full Book Online (Free PDF):** *"A New Method for the Aspiring Inventor"* — available on the [Official PIM Homepage](https://google.com).
+* **Read the Full Book Online (Free PDF):** *"A New Method for the Aspiring Inventor"* — available on the (https://sites.google.com/view/new-method-of-invention/home)
 * **Author Contact:** tatarin7865@gmail.com
