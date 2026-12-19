@@ -1,8 +1,8 @@
 # Parametric Invention Method (PIM) — AI Engineering Framework
 
-**Author:** Salavat A. Latypov (Mechanical Engineer & Inventor, over 50 granted patents)  
 **Official Website & Full Book (Free PDF):** [New Method of Invention](https://google.com)  
 **Solved Classic Problems:** [Step-by-Step Walkthroughs](https://google.com)  
+**Patents & Case Studies:** [Real-World Engineering Applications](https://google.com)  
 **Patents & Case Studies:** [Real-World Engineering Applications](https://google.com)  
 
 ---
