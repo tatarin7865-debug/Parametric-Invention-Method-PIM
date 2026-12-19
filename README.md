@@ -3,7 +3,6 @@
 **Official Website & Full Book (Free PDF):** [New Method of Invention](https://google.com)  
 **Solved Classic Problems:** [Step-by-Step Walkthroughs](https://google.com)  
 **Patents & Case Studies:** [Real-World Engineering Applications](https://google.com)  
-**Patents & Case Studies:** [Real-World Engineering Applications](https://google.com)  
 
 ---
 
@@ -46,4 +45,4 @@ This methodology and its AI prompt architecture are created strictly for **peace
 ## Book & Contact
 
 * **Read the Full Book Online (Free PDF):** *"A New Method for the Aspiring Inventor"* — available on the [Official PIM Homepage](https://google.com).
-* **Author Contact:** tatarin7865@gmail.com``
+* **Author Contact:** tatarin7865@gmail.com
