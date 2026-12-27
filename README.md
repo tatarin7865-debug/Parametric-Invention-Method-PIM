@@ -1,12 +1,12 @@
 # Parametric Invention Method (PIM) — AI Engineering Framework
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25440971.svg)](https://doi.org/10.5281/zenodo.25440971)
 
-**Official Website & Full Book (Free PDF):** https://sites.google.com/view/new-method-of-invention/home
+**Official Website & Full Book (Free PDF):** <https://sites.google.com/view/new-method-of-invention/home>
 
-**Official Scientific Archive & DOI (Zenodo):** https://doi.org/10.5281/zenodo.25440971
+**Official Scientific Archive & DOI (Zenodo):** <https://doi.org/10.5281/zenodo.25440971>
 
-**Solved Classic Problems:** https://sites.google.com/view/new-method-of-invention/solving-classic-problems  
-**Patents & Case Studies:** https://sites.google.com/view/new-method-of-invention/patents-case-studies
+**Solved Classic Problems:** <https://sites.google.com/view/new-method-of-invention/solving-classic-problems>  
+**Patents & Case Studies:** <https://sites.google.com/view/new-method-of-invention/patents-case-studies>
 
 
 
