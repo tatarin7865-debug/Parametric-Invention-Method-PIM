@@ -3,10 +3,11 @@
 
 **Official Website & Full Book (Free PDF):** https://sites.google.com/view/new-method-of-invention/home
 
-**Official Scientific Archive & DOI (Zenodo):** https://doi.org
+**Official Scientific Archive & DOI (Zenodo):** https://doi.org/10.5281/zenodo.25440971
 
-**Solved Classic Problems:** https://google.com  
-**Patents & Case Studies:** https://google.com
+**Solved Classic Problems:** https://sites.google.com/view/new-method-of-invention/solving-classic-problems  
+**Patents & Case Studies:** https://sites.google.com/view/new-method-of-invention/patents-case-studies
+
 
 
 ---
