@@ -50,5 +50,5 @@ This methodology and its AI prompt architecture are created strictly for **peace
 
 ## Book & Contact
 
-* **Read the Full Book Online (Free PDF):** *"A New Method for the Aspiring Inventor"* — available on the (https://sites.google.com/view/new-method-of-invention/home)
-* **Author Contact:** tatarin7865@gmail.com
+* **Read the Full Book Online (Free PDF):** *"A New Method for the Aspiring Inventor"* — available on the (<https://sites.google.com/view/new-method-of-invention/home>)
+* **Author Contact:** <tatarin7865@gmail.com>
